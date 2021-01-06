@@ -5,3 +5,5 @@ g yi import ettğiniz anda size bir değer girmenizi ister<br>
 -----------------------------------------------------------
 import g<br>
 ?hata
+fixlendi
+--------
